@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Invisible Money - Track your small daily expenses and see how they grow into big savings over time. Smart personal finance tracking.">
+    <title>Invisible Money</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--Header-->
+    <header>
+        <h1>Invisible Money</h1>
+        <p>Small habits → big goals</p>
+    </header>
+    <main>
+        <!--Column 1-->
+        <article class="part1">
+        <!--Add Expense Section-->
+        <section class="addExpense">
+            <p>Add Expense</p>
+            <input type="text" placeholder="Name" id="expenseName"><br>
+            <input type="number" min="1" placeholder="dailyCost" id="dailyCost"><br>
+            <input type="number" max="120" min="1" placeholder="daysGoal" id="daysGoal"><br>
+            <button id="addBTN">Add</button>
+        </section>
+        <!--Expense list section-->
+            <section class="expensesList">
+                <ul id="expenseList">
+                    <!-- Elementele vor fi adăugate aici din JS -->
+                </ul>
+            </section>
+        </article>
+        <!--Column 2-->
+        <article class="part2">
+            <!--Summary & Statistics-->
+            <section class="summary">
+                <h1>Summary & Statistics</h1>
+                <p id="totalSaved">Total saved:</p>
+                <p></p>
+                <div class="totalProgressContainer">
+                    <div id="totalProgress"></div>
+                </div>
+            </section>
+            <section class="buy">
+                <p>What Your Savings Can Buy</p>
+                <ul>
+                    <li id="object1"></li>
+                    <li id="object2"></li>
+                    <li id="object3"></li>
+                    <li id="object4"></li>
+                </ul>
+            </section>
+        </article>
+        <!--Column 3-->
+        <article class="part3">
+        <!--Charts -->
+            <section class="Charts">
+                <div class="graphicOne">
+                    <div id="expense1"></div>
+                    <div id="expense2"></div>
+                    <div id="expense3"></div>
+                    <div id="expense4"></div>
+                </div>
+        </article>
+        <article class="part4">
+            <section class="settings">
+                <button id="mode"><svg xmlns="http://www.w3.org/2000/svg" height="48px" viewBox="0 -960 960 960" width="48px" fill="#e3e3e3"><path d="M480-80q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 83-31.5 156T763-197q-54 54-127 85.5T480-80Zm20-60q137-10 228.5-106T820-480q0-138-91.5-234T500-820v680Z"/></svg></button>
+                <button id="resetData">Reset</button>
+            </section>
+            <section class="motivational"> 
+                <p>True wealth grows from unseen savings.</p>
+            </section>
+        </article>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
